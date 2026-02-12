@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+    <head>
+        <title>Main Page</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    </head>
+    <body>
+        {% include 'navbar.html' %}
+        <hr>
+        {% block content %}
+
+        {% endblock %}
+
+       <hr>
+       <h2>E-Mall is a full-featured e-commerce web application designed to provide a seamless online shopping experience. It allows users to explore products, add items to cart, place secure orders, and manage their purchases efficiently. The platform focuses on performance, security, and user-friendly design.</h2> 
+    </body>
+</html>
+
+
+
+

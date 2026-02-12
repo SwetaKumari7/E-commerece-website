@@ -1,0 +1,27 @@
+System_design
+Customer operation
+1.Add Customer..y
+2.View all Customer...y
+3.View Customer details..y
+4.view Customer orders..y
+5.update Customer..y
+6.deleter Customer..y
+7.place order include inlineFormset..y
+
+Product operations
+1.add Product..y
+2.view product list..y
+3.view product details..y
+4.update product..y
+5.delete product..y
+6.filter by category/tags..n
+
+Order operation
+1.create orders...y
+2.view all orders....y
+3.update order status...y
+4.delete order...y
+
+Tags operation
+1.Add tags..n
+2.Assign tag to product...n

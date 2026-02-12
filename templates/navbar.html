@@ -1,0 +1,47 @@
+{% load static %}
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <img src="{% static 'images/emall.jpg' %}">
+  <button class="navbar-toggler" type="button" data-toggle="collapse"
+          data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="{%url 'home' %}">Dashboard</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{%url 'product' %}">Products</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'customer_list' %}">Customers</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{% url 'tag_list' %}">Tag</a>
+      </li>
+
+    </ul>
+  </div>
+
+  <span class="hello-msg"style="color: green;" >HELLO,{{request.user.username}}</span>
+   <span><a class="hello-msg" href= "{% url 'logout' %}">logout</a></span>
+
+   {% comment %} <span style="color:red">
+  USER: {{ request.user }} |
+  AUTH: {{ request.user.is_authenticated }}
+</span> {% endcomment %}
+
+
+
+
+
+
+
+  {% comment %} <span class="user-badge"> {% endcomment %}
+    {% comment %} 👋 {{ request.user.username }}
+</span>
+<a class="logout-btn" href="{% url 'logout' %}">
+    Logout
+</a> {% endcomment %}
+
+</nav>

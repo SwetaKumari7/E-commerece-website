@@ -1,0 +1,27 @@
+{% extends 'main.html' %}
+{% load static %}
+{% block content %}
+
+<div class="card" style="width:18rem;">
+    <div class="card-body">
+        <h4 class="card-tittle">Product update</h4>
+        {% comment %} <h5 class="card-tittle">{{product_name}}</h5> {% endcomment %}
+        <form action="" method="POST">
+            {% csrf_token %}
+    </div>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">NAME={{form.name}}</li>
+    <li class="list-group-item">PRICE={{form.price}}</li>
+    <li class="list-group-item">CATEGORY={{form.category}}</li>
+    <li class="list-group-item">DESCRIPTION={{form.description}}</li>
+    <li class="list-group-item">DATE CREATED={{form.date_created}}</li>
+    <li class="list-group-item">TAG={{form.tags}}</li>
+  </ul>
+  <div>
+    <a href="{% url 'home' %}" class="card-link">Back</a>
+    <input type="submit" name="submit">
+</div>
+</form>
+</div>
+</div>
+{% endblock %}

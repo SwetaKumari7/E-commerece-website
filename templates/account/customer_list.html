@@ -1,0 +1,34 @@
+{%  extends 'main.html' %}
+
+{% block content %}
+
+		<br>
+
+		<div class="row">
+			<div class="col-md">
+				<div class="card card-body">
+					<h5>Products</h5>
+				</div>
+				<div class="card card-body">
+					<table class="table">
+						<tr>
+							<th>Name</th>
+							<th>Phone</th>
+							<th>Email</th>
+						</tr>
+
+						{% for i in customer %}
+							<tr>
+								<td>{{i.name}}</td>
+								<td>{{i.phone}}</td>
+								<td>{{i.email}}</td>
+							</tr>
+						{% endfor %}
+
+					</table>
+				</div>
+			</div>
+
+		</div>
+
+{% endblock content %}

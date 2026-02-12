@@ -1,0 +1,43 @@
+{%  extends 'main.html' %}
+
+{% block content %}
+
+		<br>
+
+		<div class="row">
+			<div class="col-md">
+				<div class="card card-body">
+					<h5>Products</h5>
+				</div>
+				
+				<div class="card card-body">
+					<table class="table">
+						<tr>
+							<th>Tag List</th>
+							<a class="btn btn-outline-secondary btn-sm btn_block" href="{% url 'import_csv' %}">import tag</a>
+							{% comment %} <th>Product</th>
+							<th>date</th>
+                            <th>Status</th>
+                            <th>Update</th>
+                            <th>Delete</th> {% endcomment %}
+						</tr>
+
+						{% for i in tag %}
+							<tr>
+								<td>{{i.name}}</td>
+								{% comment %} <td>{{i.product.name}}</td>
+								<td>{{i.date_created}}</td>
+                                <td>{{i.status}}</td>
+                                {% comment %} <td><a href="{%url 'updateorder' i.id %}">Update</a></td>
+                                <td><a href="{%url 'delete_order' i.id %}">Delete</a></td> {% endcomment %} 
+                                
+							</tr>
+						{% endfor %}
+
+					</table>
+				</div>
+			</div>
+
+		</div>
+
+{% endblock content %}
